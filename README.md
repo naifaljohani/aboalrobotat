@@ -6,6 +6,6 @@
 
 | Part | License |
 |------|---------|
-| Hardware design files (`altium/`: Altium schematics, PCB layout, project outputs) | [CERN Open Hardware Licence v2 – Permissive (CERN-OHL-P-2.0)](altium/LICENSE) |
+| Hardware design files (`altium/`: Altium schematics, PCB layout, project outputs) | [CERN Open Hardware Licence v2 – Permissive (CERN-OHL-P-2.0)](LICENSE) |
 
 Copyright (c) 2024-2026 naifaljohani
