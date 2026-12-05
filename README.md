@@ -1,5 +1,5 @@
 > [!WARNING]
-> **All the designs are preliminary and have bugs. You have been warned.**
+> **All the designs are preliminary and not compliance certified. You have been warned.**
 
 <p align="center">
   <img src="media/pcb_3d.gif" alt="aboalrobotat PCB 3D view" width="600">
