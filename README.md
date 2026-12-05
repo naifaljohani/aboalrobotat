@@ -18,3 +18,8 @@ An open-source learning platform for basic robotics concepts, based on the ESP32
 | Hardware design files (`altium/`: Altium schematics, PCB layout, project outputs) | [CERN Open Hardware Licence v2 – Permissive (CERN-OHL-P-2.0)](LICENSE) |
 
 Copyright (c) 2024-2026 naifaljohani
+
+## Use of AI
+
+AI tools were used for documentation only. The hardware design (schematics,
+PCB layout) was not AI-assisted.
