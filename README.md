@@ -2,6 +2,15 @@
   <img src="media/pcb_3d.gif" alt="aboalrobotat PCB 3D view" width="600">
 </p>
 
+# aboalrobotat
+
+An open-source learning platform for basic robotics concepts, based on the ESP32.
+
+- Builds a **4WD robot** and a **balancing robot**
+- Uses basic DC motors
+- Powered by **AA batteries** or a **USB-C power bank**
+- Programmed over **USB-C**
+
 ## License
 
 | Part | License |
