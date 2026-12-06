@@ -20,7 +20,7 @@
 
 An open-source learning platform for basic robotics concepts, based on the ESP32.
 
-- **Low cost:** students use their own **power bank** for power and their own **smartphone** for control, so the kit needs no dedicated battery pack or remote controller
+- **Lowering the cost** by leveraging students' own **power banks** for power and their **smartphones** for control, so the kit needs no dedicated battery pack or remote controller
 - Builds a **4WD robot** and a **balancing robot**
 - Uses basic DC motors
 - Powered by **AA batteries** or a **USB-C power bank**
