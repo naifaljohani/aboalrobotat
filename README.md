@@ -16,6 +16,14 @@
   <img src="media/pcb_3d.gif" alt="aboalrobotat PCB 3D view" width="600">
 </p>
 
+<table>
+<tr>
+<td width="33%" align="center"><img src="media/robot_front.jpg" alt="aboalrobotat 4WD robot powered by a USB-C power bank" width="100%"><br>4WD robot running from a USB-C power bank</td>
+<td width="33%" align="center"><img src="media/robot_angle.jpg" alt="aboalrobotat main board with the top plate" width="100%"><br>Main board with the top plate</td>
+<td width="33%" align="center"><img src="media/robot_back.jpg" alt="aboalrobotat with the AA battery holder" width="100%"><br>AA battery option</td>
+</tr>
+</table>
+
 # aboalrobotat
 
 An open-source learning platform for basic robotics concepts, based on the ESP32.
