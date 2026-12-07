@@ -12,6 +12,8 @@
   | ESP32-S2-SOLO-2-N4R2 | Same pinout, longer module | PCB antenna version: 18 × 25.5 mm with an antenna keep-out zone at the board edge, so the footprint and layout need updating. |
   | ESP32-S3 modules (e.g. ESP32-S3-WROOM-1 / -1U) | Redesign | Dual-core and adds Bluetooth LE, but a different pinout, so the schematic and layout must be redone. |
 
+- **Use V-grooving (V-scoring) instead of holes** to separate the break-away parts of the board. The current version uses rows of perforation holes (mouse bites), which leave rough edges after snapping; V-grooves give a cleaner, straighter break.
+
 <p align="center">
   <img src="media/pcb_3d.gif" alt="aboalrobotat PCB 3D view" width="600">
 </p>
