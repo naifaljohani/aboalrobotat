@@ -3,14 +3,7 @@
 
 ## Improvements for the next version
 
-- **Replace the ESP32-S2-SOLO-U module.** Espressif has marked all ESP32-S2-SOLO and SOLO-U variants as End of Life (EOL), so they are not recommended for new designs. Suggested replacements:
-
-  | Module | Fit | Notes |
-  |--------|-----|-------|
-  | **ESP32-S2-SOLO-2U-N4R2** (recommended) | Drop-in | Same pin layout (41 pins) and same size (18 × 19.2 mm) as the current SOLO-U-N4R2, with 4 MB flash, 2 MB PSRAM and an external antenna connector. Uses the newer ESP32-S2 chip revision v1.0, so check the ESP-IDF / Arduino core version. |
-  | ESP32-S2-SOLO-2U-N4 / -N16 | Drop-in | Same footprint, without PSRAM (4 MB or 16 MB flash). |
-  | ESP32-S2-SOLO-2-N4R2 | Same pinout, longer module | PCB antenna version: 18 × 25.5 mm with an antenna keep-out zone at the board edge, so the footprint and layout need updating. |
-  | ESP32-S3 modules (e.g. ESP32-S3-WROOM-1 / -1U) | Redesign | Dual-core and adds Bluetooth LE, but a different pinout, so the schematic and layout must be redone. |
+- **Replace the ESP32-S2-SOLO-U module.** Espressif has marked all ESP32-S2-SOLO and SOLO-U variants as End of Life (EOL), so they are not recommended for new designs. Pick a current replacement from [Espressif's module list](https://www.espressif.com/en/products/modules).
 
 - **Use V-grooving (V-scoring) instead of holes** to separate the break-away parts of the board. The current version uses rows of perforation holes (mouse bites), which leave rough edges after snapping; V-grooves give a cleaner, straighter break.
 
