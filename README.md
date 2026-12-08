@@ -5,6 +5,8 @@
 
 - **Replace the ESP32-S2-SOLO-U module.** Espressif has marked all ESP32-S2-SOLO and SOLO-U variants as End of Life (EOL), so they are not recommended for new designs. Pick a current replacement from [Espressif's module list](https://www.espressif.com/en/products/modules).
 
+- **Replace the MPU-6050 motion sensor.** TDK InvenSense has marked the MPU-6050 as End of Life (EOL), so it is not recommended for new designs. Pick a current replacement from [TDK InvenSense's 6-axis motion sensor list](https://invensense.tdk.com/products/motion-tracking/6-axis/).
+
 - **Use V-grooving (V-scoring) instead of holes** to separate the break-away parts of the board. The current version uses rows of perforation holes (mouse bites), which leave rough edges after snapping; V-grooves give a cleaner, straighter break.
 
 <p align="center">
