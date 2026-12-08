@@ -21,6 +21,13 @@
 </tr>
 </table>
 
+<table>
+<tr>
+<td width="33%" align="center"><img src="media/robot_balance_front.jpg" alt="aboalrobotat in the balancing configuration, front view" width="100%"><br>Balancing configuration, front</td>
+<td width="33%" align="center"><img src="media/robot_balance_back.jpg" alt="aboalrobotat in the balancing configuration, back view" width="100%"><br>Balancing configuration, back</td>
+</tr>
+</table>
+
 # aboalrobotat
 
 An open-source learning platform for basic robotics concepts, based on the ESP32.
