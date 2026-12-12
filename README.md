@@ -30,11 +30,11 @@
 
 # aboalrobotat
 
-An open-source learning platform for basic robotics concepts, based on the ESP32.
+An open-source, single-board ESP32 robot where the PCB is the chassis. It builds as a 4WD or balancing robot, runs on a USB-C power bank or AA batteries, and is controlled from a smartphone.
 
 - **Lowering the cost** by using existing **power banks** for power and **smartphones** for control, so the kit needs no dedicated battery pack or remote controller
 - **Single-board robot** with very minimal assembly: the PCB is the chassis, and the motors and wheels mount straight onto it
-- **Open design**: because the design is open, anyone can build their own board and keep practicing in their free time, outside the classroom
+- **Open design**: anyone can build, modify and improve their own board
 - Builds a **4WD robot** and a **balancing robot**
 - Uses basic DC motors
 - Powered by **AA batteries** or a **USB-C power bank**
